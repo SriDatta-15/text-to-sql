@@ -28,12 +28,15 @@ This project helps users query PostgreSQL databases using plain English and expl
    git clone <your-repository-url>
    cd <your-project-folder>
 2.Install dependencies
-pip install -r requirements.txt
+```bash
+   pip install -r requirements.txt
+
 3.Configure environment variables
 Create a .env file (or configure system environment variables) with your Groq API key and PostgreSQL connection credentials (DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD).
 4.Run the application
-streamlit run app.py
-Project Structure
+      streamlit run app.py
+
+5.Project Structure
 ├── app.py
 ├── requirements.txt
 ├── .env.example
